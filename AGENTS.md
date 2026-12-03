@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Museum site
+- The museum lives as a static three.js page in public/musee/index.html (adapted from MahumSamar/card-tunnel-portfolio); "/" redirects to it. Why: the original design must stay byte-for-byte except content.
+- Card images are sprite sheets in public/musee/sheets/, rendered from HTML at the exact card rects of the DATA block. Why: keeps the original texture mapping untouched.
